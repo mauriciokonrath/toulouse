@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f3ed" />
+  <meta name="description" content="Painel de acompanhamento da viagem à JURIX 2026 em Toulouse: roteiro, compras, orçamento e checklist." />
+  <title>Minha Toulouse · JURIX 2026</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="Ir ao início"><span class="brand-mark">T<span>✶</span></span><span>MINHA <strong>TOULOUSE</strong><small>DIÁRIO DE VIAGEM</small></span></a>
+      <div class="side-caption">NAVEGAÇÃO</div>
+      <nav class="nav" aria-label="Seções do site">
+        <a href="#inicio" class="nav-link active"><span class="nav-ico">◫</span> Visão geral</a>
+        <a href="#roteiro" class="nav-link"><span class="nav-ico">◷</span> Roteiro diário</a>
+        <a href="#lugares" class="nav-link"><span class="nav-ico">⌖</span> Lugares & cafés</a>
+        <a href="#compras" class="nav-link"><span class="nav-ico">◈</span> Lista de compras</a>
+        <a href="#orcamento" class="nav-link"><span class="nav-ico">◎</span> Orçamento</a>
+        <a href="#checklist" class="nav-link"><span class="nav-ico">☑</span> Checklist</a>
+        <a href="#config" class="nav-link"><span class="nav-ico">⚙</span> Ajustes & backup</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="travel-memo"><span class="travel-memo-pin">✦</span><strong>Uma semana na Ville Rose</strong><p>Trabalho, pesquisa, experiências e boas descobertas.</p></div>
+        <div class="sidebar-foot">05 — 13 DEZ · 2026<br/>TOULOUSE, FRANÇA</div>
+      </div>
+    </aside>
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="menu-button" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <div class="topbar-left"><span class="topbar-dot"></span> PLANEJAMENTO DA VIAGEM <span class="topbar-separator">/</span> DEZEMBRO 2026</div>
+        <div class="topbar-right"><span class="time-zone">🇫🇷 Toulouse · <span id="toulouse-clock">--:--</span></span><button class="small-btn" id="top-export">↓ Exportar dados</button></div>
+      </header>
+      <main>
+        <section id="inicio" class="section welcome-section">
+          <div class="hero">
+            <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-line"></span> FRANÇA · 2026</div><h1>Bon voyage,<br/><em>Toulouse.</em></h1><p>Sua viagem, do paper aceito aos discos de vinil. Um só lugar para planejar e acompanhar cada detalhe.</p><div class="hero-tags"><span>✈ FLN → LIS → TLS</span><span>▣ 05–13 DEZ</span><span>◉ JURIX 2026</span></div><a class="hero-cta" href="#roteiro">Explorar meu roteiro <span>↗</span></a></div>
+            <div class="hero-photo" role="img" aria-label="Place du Capitole, Toulouse"><div class="hero-photo-label"><span>01 / DESTINO</span><strong>La Ville Rose</strong><small>Occitanie, França</small></div></div>
+          </div>
+          <div class="section-head over-stats"><div><div class="kicker">SEU PAINEL</div><h2>À primeira vista</h2></div><div class="today-pill" id="countdown">Preparando os detalhes...</div></div>
+          <div class="stats-grid">
+            <div class="stat-card"><div class="stat-icon sand">✈</div><p>Dias de viagem</p><strong>9 <small>dias</small></strong><span>05 a 13 de dezembro</span></div>
+            <div class="stat-card"><div class="stat-icon rose">▤</div><p>Orçamento principal</p><strong id="stat-budget">—</strong><span>Voo + hotel + inscrição</span></div>
+            <div class="stat-card"><div class="stat-icon lilac">☑</div><p>Checklist concluído</p><strong id="stat-tasks">0 / 0</strong><div class="meter"><span id="task-meter" style="width:0%"></span></div></div>
+            <div class="stat-card"><div class="stat-icon mint">◈</div><p>Compras marcadas</p><strong id="stat-shopping">0 / 0</strong><span>Sua wishlist na França</span></div>
+          </div>
+          <div class="overview-grid">
+            <div class="feature-card"><div class="kicker">COMPROMISSO PRINCIPAL</div><h3>JURIX 2026</h3><p><strong>8 a 10 de dezembro</strong> · Universidade Toulouse Capitole</p><p class="feature-description">Apresentação do artigo <em>Verifiable Attribution for Representative Personal AI</em>. Dia e horário da apresentação ainda a confirmar.</p><div class="inline-actions"><a href="https://jurix.nl/" target="_blank" rel="noopener">Site oficial ↗</a><a href="#checklist">Preparação ↗</a></div></div>
+            <div class="notebook-card"><div class="kicker">NOTAS RÁPIDAS</div><h3>Não esquecer</h3><textarea id="quick-notes" aria-label="Notas rápidas da viagem" placeholder="Ex.: confirmar hotel, conferir passaporte, comprar eSIM..."></textarea><div class="saving-hint">✓ Salvo automaticamente neste navegador</div></div>
+          </div>
+        </section>
+        <section id="roteiro" class="section"><div class="section-head"><div><div class="kicker">DIÁRIO DE VIAGEM</div><h2>Cada dia, sua história</h2><p>Manhãs de trabalho nos dias livres, tardes para descobrir Toulouse. A programação da conferência tem prioridade.</p></div></div><div class="date-strip" id="day-tabs" role="tablist" aria-label="Selecionar dia"></div><div class="day-content" id="day-content" aria-live="polite"></div><div class="inline-tip">⏱ Horários propostos, não reservas. Confirme a programação da JURIX e o retorno aéreo antes de comprar ingressos.</div></section>
+        <section id="lugares" class="section"><div class="section-head"><div><div class="kicker">EXPLORAR A CIDADE</div><h2>Lugares que valem a visita</h2><p>Atrações, cafés, compras e vida noturna. Abra o mapa para chegar facilmente.</p></div><span class="section-count" id="places-count"></span></div><div class="filter-row" id="places-filters"></div><div class="places-grid" id="places-grid"></div></section>
+        <section id="compras" class="section"><div class="section-head"><div><div class="kicker">SOUVENIRS & DESCOBERTAS</div><h2>Minha lista de compras</h2><p>Perfumes, vinis, roupas, skincare, cabelo, gastronomia e doces. Ajuste os preços e marque o que já comprou.</p></div><button class="outline-btn" id="add-shopping">＋ Adicionar item</button></div><div class="shopping-summary"><div><span>Itens comprados</span><strong id="shopping-done">—</strong></div><div><span>Planejado na wishlist</span><strong id="shopping-total">—</strong></div><div><span>Marcados como comprados · previsto</span><strong id="shopping-bought">—</strong></div><small>Marcar como comprado não registra pagamento. Use a aba Orçamento para lançar o gasto real.</small></div><div class="filter-row" id="shopping-filters"></div><div id="shopping-groups"></div></section>
+        <section id="orcamento" class="section"><div class="section-head"><div><div class="kicker">CONTROLE FINANCEIRO</div><h2>O dinheiro da viagem</h2><p>Separe o orçamento da conferência dos extras e registre despesas reais durante a viagem.</p></div></div>
+          <div class="budget-overview"><div class="budget-major"><div class="kicker">BASE DO ORÇAMENTO · 3 ITENS</div><strong id="budget-base">—</strong><small>Passagem aérea + 8 noites de hotel + inscrição</small></div><div class="budget-major muted"><div class="kicker">PREVISÃO COM EXTRAS</div><strong id="budget-full">—</strong><small>Inclui alimentação, ingressos, internet e extras estimados</small></div><div class="budget-major muted"><div class="kicker">GASTOS REAIS LANÇADOS</div><strong id="budget-spent">—</strong><small>Valores que você registrar abaixo</small></div></div>
+          <div class="budget-layout"><div class="panel budget-edit"><div class="panel-head"><h3>Editar estimativas</h3><span>Valores em reais e euros</span></div><div class="fields-grid"><label>Voo TAP · BRL <input id="b-flight" type="number" min="0" step="10" /></label><label>Hotel · EUR/noite <input id="b-hotel" type="number" min="0" step="1" /></label><label>Noites <input id="b-nights" type="number" min="0" step="1" /></label><label>Inscrição JURIX · EUR <input id="b-registration" type="number" min="0" step="1" /></label><label>Alimentação · EUR/dia <input id="b-food" type="number" min="0" step="1" /></label><label>Dias com alimentação <input id="b-food-days" type="number" min="0" step="1" /></label><label>Outros gastos · EUR <input id="b-other" type="number" min="0" step="1" /></label><label>1 EUR em BRL <input id="b-fx" type="number" min="0" step="0.01" /></label></div><div class="budget-note">✦ O voo de R$ 9.000 é uma referência de cotação anterior, não uma compra confirmada. O câmbio é editável e não é atualizado automaticamente.</div></div><div class="panel budget-breakdown"><div class="panel-head"><h3>Composição do orçamento</h3><span id="budget-pct-label">Valores previstos</span></div><div id="budget-bars"></div><div class="budget-note">Passeios: Halle (€ 21) + Muséum (€ 12), valores inteiros de referência. Compras não entram no orçamento-base.</div></div></div>
+          <div class="panel expense-panel"><div class="panel-head"><h3>Gastos realizados</h3><button id="add-expense" class="outline-btn">＋ Registrar gasto</button></div><div class="expenses-scroll"><table class="expense-table"><thead><tr><th>Data</th><th>Descrição</th><th>Categoria</th><th>Valor</th><th></th></tr></thead><tbody id="expenses-body"></tbody></table></div></div>
+        </section>
+        <section id="checklist" class="section"><div class="section-head"><div><div class="kicker">ANTES DE EMBARCAR</div><h2>Checklist sem estresse</h2><p>Marque o que já resolveu. Você também pode acrescentar tarefas próprias.</p></div><button class="outline-btn" id="add-task">＋ Nova tarefa</button></div><div class="checklist-overview"><div class="checklist-progress"><strong id="checklist-label">0%</strong><div class="meter large"><span id="checklist-meter" style="width:0%"></span></div></div><span id="checklist-text">0 tarefas concluídas</span></div><div id="tasks-groups" class="tasks-groups"></div></section>
+        <section id="config" class="section"><div class="section-head"><div><div class="kicker">SEUS DADOS</div><h2>Ajustes & backup</h2><p>O site funciona sem login. Seus registros ficam guardados no navegador do aparelho onde você os fez.</p></div></div><div class="config-grid"><div class="panel"><h3>Faça um backup</h3><p>Exporte um arquivo JSON para levar seus dados para outro celular ou computador. É a forma mais segura de não perder seu acompanhamento.</p><div class="row-buttons"><button class="primary-btn" id="export-json">↓ Baixar backup JSON</button><label class="outline-btn upload-button">↑ Importar backup <input type="file" id="import-json" accept="application/json,.json" hidden /></label></div></div><div class="panel"><h3>Publicar e usar</h3><p>Depois de enviar os arquivos ao GitHub Pages, você pode abrir pelo celular e adicionar à tela inicial. As informações não são sincronizadas entre dispositivos.</p><div class="row-buttons"><button class="outline-btn" id="print-page">⎙ Imprimir roteiro</button><button class="danger-link" id="reset-data">Restaurar dados iniciais</button></div></div></div><div class="credits"><p><strong>Fontes e transparência.</strong> Os preços marcados como referência podem mudar. Informações de atrações: <a href="https://www.halledelamachine.fr/tarifs/" target="_blank" rel="noopener">Halle de la Machine</a>, <a href="https://museum.toulouse-metropole.fr/horaires-tarifs-acces/" target="_blank" rel="noopener">Muséum</a>, <a href="https://www.toulouse-tourisme.com/en/christmas-in-toulouse/" target="_blank" rel="noopener">Toulouse Tourisme</a> e <a href="https://jurix.nl/" target="_blank" rel="noopener">JURIX</a>.</p><p>Foto principal: <a href="https://commons.wikimedia.org/wiki/File:Toulouse_-_Capitole.jpg" target="_blank" rel="noopener">Toulouse – Capitole, Wikimedia Commons</a>. Fotos complementares: páginas das atrações e Wikimedia Commons (links nas imagens). Confira as condições de cada estabelecimento antes de visitar.</p></div></section>
+      </main>
+      <footer class="footer"><span>MINHA TOULOUSE · 2026</span><span>Feito para acompanhar sua viagem · Dados salvos localmente</span><a href="#inicio">Voltar ao topo ↑</a></footer>
+    </div>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal" aria-labelledby="modal-title"><form id="modal-form" method="dialog"><div class="modal-head"><h3 id="modal-title"></h3><button type="button" class="icon-close" id="close-modal" aria-label="Fechar">✕</button></div><div id="modal-fields" class="modal-fields"></div><div class="modal-actions"><button type="button" class="outline-btn" id="cancel-modal">Cancelar</button><button type="submit" class="primary-btn">Salvar</button></div></form></dialog>
+</body>
+</html>
