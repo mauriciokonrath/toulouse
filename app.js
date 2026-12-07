@@ -18,20 +18,33 @@ const TRAVEL_DAYS = [
   ['16:00','Garimpo de vinis','Visitar lojas independentes, conferir condição e prensagem','Centro histórico','Compras','Disquaire vinyle Toulouse centre'],
   ['18:30','Café e passeio livre','Fazer pausa e aproveitar o centro iluminado','Centro histórico','Livre','']
  ]},
- {date:'2026-12-08',week:'TER',title:'JURIX · Workshops',subtitle:'Programação acadêmica em primeiro lugar. Recepção à noite, conforme convite.',badge:'JURIX',entries:[
-  ['09:00','Workshops da JURIX','Horário ilustrativo: consultar agenda final da conferência','Université Toulouse Capitole','Conferência','Université Toulouse Capitole'],
-  ['14:00','Atividades e networking','Sessões, workshops e contatos acadêmicos','JURIX 2026','Conferência',''],
-  ['18:30','Welcome Reception','Recepção na Salle des Illustres; conferir convite digital e condições de acesso','Capitole · Salle des Illustres','Evento · confirmar','Salle des Illustres Capitole Toulouse']
+ {date:'2026-12-08',week:'TER',title:'JURIX · Workshops e Welcome Reception',subtitle:'Workshops e tutoriais durante o dia na Manufacture des Tabacs; recepção no Capitole às 18h30.',badge:'JURIX · PROGRAMA OFICIAL',entries:[
+  ['08:30','Credenciamento','Chegar à Manufacture des Tabacs e conferir a sala do workshop escolhido','Manufacture des Tabacs · 21 Allée de Brienne','Conferência','21 Allée de Brienne, Toulouse'],
+  ['09:00','Workshops · Sessão 1','Workshops em paralelo, até 10h30; salas MB conforme programação','Manufacture des Tabacs','Conferência','21 Allée de Brienne, Toulouse'],
+  ['11:00','Workshops · Sessão 2','Após coffee break das 10h30; programação até 12h40','Manufacture des Tabacs','Conferência','21 Allée de Brienne, Toulouse'],
+  ['13:45','Workshops · Sessão 3','Sessões da tarde; Everyday Law em MB405 (13h45–17h25), conforme agenda do workshop','Manufacture des Tabacs','Conferência','21 Allée de Brienne, Toulouse'],
+  ['15:50','Workshops · Sessão 4','Após pausa; atividades até 17h25 conforme trilha selecionada','Manufacture des Tabacs','Conferência','21 Allée de Brienne, Toulouse'],
+  ['18:30','Welcome Reception','Sala des Illustres. Levar convite digital ou impresso para a entrada','Salle des Illustres · Place du Capitole','Evento · convite necessário','1 Place du Capitole, Toulouse']
  ]},
- {date:'2026-12-09',week:'QUA',title:'JURIX · Conferência',subtitle:'Dia dedicado à pesquisa, palestras e contatos.',badge:'JURIX',entries:[
-  ['09:00','Sessões da JURIX','Horários oficiais e sessão do artigo a confirmar','Université Toulouse Capitole','Conferência','Université Toulouse Capitole'],
-  ['14:00','Programação acadêmica','Palestras e networking conforme grade oficial','JURIX 2026','Conferência',''],
-  ['19:00','Passeio pelo Garonne','Opcional se houver tempo e energia após o evento','Quai de la Daurade','Turismo · gratuito','Quai de la Daurade Toulouse']
+ {date:'2026-12-09',week:'QUA',title:'JURIX · Conferência, dia 1',subtitle:'Abertura, keynote Margaret Hagan, sessões orais e jantar de premiação.',badge:'JURIX · PROGRAMA OFICIAL',entries:[
+  ['08:30','Credenciamento','Recepção e orientação de sala na universidade','Université Toulouse Capitole · campus Arsenal (acesso de referência)','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['09:00','Abertura','Boas-vindas de 09h00 a 09h15','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['09:15','Sessão oral 1','Forecasting and evaluating legal AI, até 10h45','Universidade · auditório a confirmar','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['11:15','Keynote · Margaret Hagan','The Next Wave of AI-Powered Legal Help (até 12h15)','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['13:15','Sessão oral 2','Precedent, factors and argument (até 14h45)','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['14:45','Sessão de pôsteres A','Pôsteres e networking, até 16h15','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['16:20','Sessão oral 3','Legal data, retrieval and generalization, até 18h00','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['19:30','Jantar e premiações da JURIX','Dinner at The Social Hub and awards, conforme programa oficial','The Social Hub Toulouse · 1 Rue de Sébastopol','Evento · conferir inscrição','1 Rue de Sébastopol, Toulouse']
  ]},
- {date:'2026-12-10',week:'QUI',title:'JURIX · Segundo dia',subtitle:'Últimas sessões e apresentação, conforme programação oficial.',badge:'JURIX',entries:[
-  ['09:00','Conferência e apresentação','Conferir horário final do paper; slides e backup preparados','Université Toulouse Capitole','Conferência','Université Toulouse Capitole'],
-  ['14:00','Sessões e encerramento','Prioridade para compromissos acadêmicos','JURIX 2026','Conferência',''],
-  ['19:00','Bairro Carmes','Jantar e caminhada depois da conferência, se houver tempo','Place des Carmes','Turismo · livre','Place des Carmes Toulouse']
+ {date:'2026-12-10',week:'QUI',title:'JURIX · Seu paper às 14h35!',subtitle:'Apresentação confirmada das 14h35 às 14h55; reservar o dia inteiro para a conferência.',badge:'APRESENTAÇÃO · 14h35',entries:[
+  ['08:30','Credenciamento','Início do segundo dia de conferência','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['09:00','Sessão oral 4','Legal AI in practice (até 10h30)','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['11:00','Keynote · Elliott Ash','Measuring Constitutional Reasoning (até 12h00)','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['13:00','Sessão de pôsteres B','Pôsteres e networking até 14h30','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['14:20','Preparar apresentação','Estar próximo do auditório, conferir slides e passagem do microfone','Universidade · sala da sessão 5 a confirmar','Apresentação','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['14:35','★ SUA APRESENTAÇÃO — JURIX 2026','Verifiable Attribution for Representative Personal AI · 14h35–14h55 · Sessão oral 5: Governance, transparency and accountability','Université Toulouse Capitole · sala a confirmar','Apresentação · 20 minutos','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['14:55','Sessão oral 5 · Continuação','Trabalhos sobre explainability, compliance e transparência até 16h25','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse'],
+  ['16:25','Debate geral e encerramento','General Board Discussion and closing até 17h15','Université Toulouse Capitole','Conferência','2 Rue du Doyen Gabriel Marty, Toulouse']
  ]},
  {date:'2026-12-11',week:'SEX',title:'Máquinas gigantes e engenharia',subtitle:'Trabalho pela manhã e Halle de la Machine à tarde.',badge:'TRABALHO + LAZER',entries:[
   ['09:00','Trabalho remoto','Bloco de trabalho até 13h','Hotel ou coworking','Trabalho',''],
@@ -51,6 +64,11 @@ const TRAVEL_DAYS = [
 ];
 
 const PLACES = [
+ {id:'jurix-manufacture',name:'JURIX · Workshops / Manufacture des Tabacs',type:'JURIX oficial',price:'Participação conforme inscrição',when:'08/12 · 08h30–17h25',address:'21 Allée de Brienne, 31000 Toulouse, França',desc:'Campus Manufacture des Tabacs. As salas MB recebem workshops e tutoriais. Verifique a sala exata do workshop na programação.',photo:'',credit:'',ticket:'programa-jurix.html'},
+ {id:'jurix-arsenal',name:'JURIX · Conferência principal / UT Capitole',type:'JURIX oficial',price:'Participação conforme inscrição',when:'09–10/12 · manhã e tarde',address:'2 Rue du Doyen Gabriel Marty, 31000 Toulouse, França',desc:'Endereço de referência do campus Arsenal. Confirme com a organização o auditório exato antes da sessão.',photo:'',credit:'',ticket:'programa-jurix.html'},
+ {id:'jurix-reception',name:'JURIX · Welcome Reception / Salle des Illustres',type:'JURIX oficial',price:'Conforme inscrição / convite',when:'08/12 · 18h30',address:'1 Place du Capitole, 31000 Toulouse, França',desc:'Recepção oficial na Salle des Illustres. Levar o convite digital ou impresso.',photo:'',credit:'',ticket:'programa-jurix.html'},
+ {id:'jurix-dinner',name:'JURIX · Jantar e premiações / The Social Hub',type:'JURIX oficial',price:'Conforme inscrição',when:'09/12 · 19h30',address:'1 Rue de Sébastopol, 31000 Toulouse, França',desc:'Jantar da conferência e entrega de prêmios conforme programa. Confirmar inscrição e acesso.',photo:'',credit:'',ticket:'programa-jurix.html'},
+
  {id:'capitole',name:'Place du Capitole',type:'Turismo',price:'Grátis',when:'06/12 · 13h30',address:'Place du Capitole, 31000 Toulouse, França',desc:'A praça mais famosa da cidade, cercada de edifícios históricos, cafés e lojas.',photo:'https://upload.wikimedia.org/wikipedia/commons/3/32/Toulouse_-_Capitole.jpg',credit:'https://commons.wikimedia.org/wiki/File:Toulouse_-_Capitole.jpg'},
  {id:'natal',name:'Mercado de Natal',type:'Turismo',price:'Entrada grátis',when:'06/12 · 18h',address:'Place du Capitole, Toulouse, França',desc:'Comidas típicas, luzes e chalés de Natal. Aberto de 26/11 a 27/12/2026.',photo:'',credit:''},
  {id:'sernin',name:'Basílica de Saint-Sernin',type:'Turismo',price:'Visita principal gratuita',when:'06/12 · 15h',address:'Place Saint-Sernin, 31000 Toulouse, França',desc:'Patrimônio histórico e excelente passeio no centro.',photo:'https://commons.wikimedia.org/wiki/Special:FilePath/Basilique%20Saint-Sernin%20-%20Toulouse.jpg?width=800',credit:'https://commons.wikimedia.org/wiki/File:Basilique_Saint-Sernin_-_Toulouse.jpg'},

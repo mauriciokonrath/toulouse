@@ -46,3 +46,15 @@ Após a primeira visita ao endereço publicado em HTTPS, o site tenta armazenar 
 ## Tecnologia
 
 HTML, CSS e JavaScript sem frameworks e sem backend. Não requer Node, instalação ou build. Você pode abrir `index.html` localmente para visualizar; para o GitHub Pages, basta publicar os arquivos.
+
+
+## Atualização: programação oficial da JURIX (07/12/2026)
+
+- `programa-jurix.html`: novo guia da conferência, com horários de 8 a 10 de dezembro, endereços, links do Google Maps, recepção, jantar e destaque da apresentação de 10/12 às 14h35.
+- `programa-oficial-jurix-2026.pdf`: cópia do programa fornecido pelo participante para consulta.
+- `index.html` e `app.js`: roteiro integrado ao programa e atualizado nos dias 8–10.
+- `sw.js`: cache renovado para que a atualização apareça no celular.
+
+**Publicação:** substitua `index.html`, `app.js`, `sw.js`; adicione `programa-jurix.html` e `programa-oficial-jurix-2026.pdf`. Os demais arquivos podem permanecer.
+
+**Nota:** endereços indicam os campi de referência. Sala exata da apresentação não consta no PDF do programa; confirmar no evento.

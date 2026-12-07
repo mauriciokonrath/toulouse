@@ -1,5 +1,5 @@
-const CACHE='minha-toulouse-2026-static-v1';
-const STATIC=['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./assets/favicon.svg','./assets/toulouse-fallback.svg'];
+const CACHE='minha-toulouse-2026-static-v2';
+const STATIC=['./','./index.html','./programa-jurix.html','./styles.css','./app.js','./manifest.webmanifest','./assets/favicon.svg','./assets/toulouse-fallback.svg'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(STATIC)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(Promise.all([caches.keys().then(keys=>Promise.all(keys.filter(k=>k!==CACHE).map(k=>caches.delete(k)))),self.clients.claim()]))});
 self.addEventListener('fetch',event=>{const req=event.request;if(req.method!=='GET'||new URL(req.url).origin!==self.location.origin)return;if(req.mode==='navigate'){event.respondWith(fetch(req).then(res=>{if(res.ok){const c=res.clone();caches.open(CACHE).then(cache=>cache.put(req,c))}return res}).catch(()=>caches.match(req).then(cached=>cached||caches.match('./index.html'))));return}event.respondWith(caches.match(req).then(cached=>cached||fetch(req).then(res=>{if(res.ok){const c=res.clone();caches.open(CACHE).then(cache=>cache.put(req,c))}return res})))})
